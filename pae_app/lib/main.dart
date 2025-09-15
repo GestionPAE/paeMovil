@@ -6,6 +6,7 @@ import 'Widgets/notificationService.dart';
 import 'api/AllApi.dart';
 import 'api/splashAuthLayout.dart';
 
+import 'providers/Usuarios/UsuarioFromProvider.dart';
 import 'providers/Usuarios/UsuariosProvider.dart';
 import 'routes/routers.dart';
 import 'routes/view404.dart';
@@ -19,6 +20,8 @@ void main() async {
 }
 
 class AppState extends StatelessWidget {
+  const AppState({super.key});
+
   @override
   Widget build(BuildContext context) {
     //print('__________>ZZZZZ');
@@ -26,6 +29,11 @@ class AppState extends StatelessWidget {
       providers: [
         // --------- provider login --------------
         ChangeNotifierProvider(lazy: false, create: (_) => UsuariosProvider()),
+
+        // --------- provider usuarios --------------
+
+        ChangeNotifierProvider(
+            lazy: false, create: (_) => UsuariosFromProvider()),
       ],
       child: MyApp(),
     );
@@ -33,6 +41,8 @@ class AppState extends StatelessWidget {
 }
 
 class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(

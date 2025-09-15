@@ -4,13 +4,13 @@ import 'package:animate_do/animate_do.dart';
 
 import 'package:flutter/material.dart';
 
-import 'package:tbib_splash_screen/splash_screen.dart';
-import 'package:tbib_splash_screen/splash_screen_view.dart';
 
-import '../pages/LoginPages.dart';
+import '../pages/login/LoginPages.dart';
 import '../services/splas.dart';
 
 class SplashScreenPage extends StatelessWidget {
+  const SplashScreenPage({super.key});
+
   // @override
   // Widget build(BuildContext context) {
   //   return SplashScreenView(
@@ -45,7 +45,7 @@ class SplashScreenPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Splas(
-        navigateRoute: FadeIn(child: LoginPages()),
+        navigateRoute: FadeIn(child: const LoginPages()),
         duration: const Duration(milliseconds: 5000),
         body: Column(
           crossAxisAlignment: CrossAxisAlignment.center,

@@ -376,7 +376,7 @@ class InputRegistro {
             ),
             Expanded(
               child: Container(
-                  margin: EdgeInsets.all(5),
+                  margin: const EdgeInsets.all(5),
                   alignment: Alignment.centerLeft,
                   height: 42,
                   child: Text(textLabel,
@@ -418,7 +418,7 @@ class InputRegistro {
             ),
             Expanded(
               child: Container(
-                  margin: EdgeInsets.all(5),
+                  margin: const EdgeInsets.all(5),
                   alignment: Alignment.centerLeft,
                   height: 42,
                   child: Text(textLabel,

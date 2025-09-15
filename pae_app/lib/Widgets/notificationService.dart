@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 
 class NotificationService {
   static GlobalKey<ScaffoldMessengerState> msnKey =
-      new GlobalKey<ScaffoldMessengerState>();
+      GlobalKey<ScaffoldMessengerState>();
   static showFlushbarError(String msn, BuildContext context) {
     return Flushbar(
       positionOffset: 10,
@@ -37,7 +37,7 @@ class NotificationService {
       //   Navigator.pop(context);
       // },
       duration: const Duration(seconds: 5),
-      leftBarIndicatorColor: Color(0xffbf001e),
+      leftBarIndicatorColor: const Color(0xffbf001e),
     )..show(context);
   }
 
@@ -82,8 +82,8 @@ class NotificationService {
         color: Colors.green,
       ),
       backgroundColor: Colors.white,
-      boxShadows: [
-        const BoxShadow(color: Colors.grey, offset: Offset(0, 1), blurRadius: 5)
+      boxShadows: const [
+        BoxShadow(color: Colors.grey, offset: Offset(0, 1), blurRadius: 5)
       ],
       margin: const EdgeInsets.symmetric(horizontal: 6.0, vertical: 50),
       flushbarStyle: FlushbarStyle.FLOATING,

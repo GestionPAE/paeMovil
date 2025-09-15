@@ -1,13 +1,9 @@
 // ignore_for_file: file_names
 
-import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:pae_app/api/AllApi.dart';
 
-import '../../Widgets/notificationService.dart';
 import '../../models/Usuarios/UsuariosModels.dart';
-import 'UsuarioFromProvider.dart';
 
 class UsuariosProvider extends ChangeNotifier {
   List<Usuario> usuarios = [];

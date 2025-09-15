@@ -9,12 +9,11 @@ class Splas extends StatefulWidget {
   final Widget body;
 
   const Splas(
-      {Key? key,
+      {super.key,
       required this.navigateRoute,
       this.pageRouteTransition,
       required this.duration,
-      required this.body})
-      : super(key: key);
+      required this.body});
 
   @override
   State<Splas> createState() => _SplasState();

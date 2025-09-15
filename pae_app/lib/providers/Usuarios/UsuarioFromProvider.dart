@@ -30,11 +30,6 @@ class UsuariosFromProvider extends ChangeNotifier {
   String sede = '';
   String idTipoContrato = '';
   String tipoContratacion = '';
-  String idRol = '';
-  String rol = '';
-  String idestado = '';
-  String estado = '';
-  String color = '';
 
   validaNewUsuario(BuildContext context) {
     print(RegExp(r'^(\w+\s+){2,}\w+$').hasMatch(nombre));
